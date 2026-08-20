@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Quest 🏠</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #10131a;
+      color: white;
+    }
+
+    .container {
+      width: min(900px, 92%);
+      margin: auto;
+      padding: 30px 0;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header h1 {
+      margin-bottom: 8px;
+      font-size: 32px;
+    }
+
+    .header p {
+      color: #aeb5c2;
+    }
+
+    .card {
+      background: #191e28;
+      border: 1px solid #2b3342;
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    button {
+      border: none;
+      border-radius: 14px;
+      padding: 15px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #2b3342;
+      color: white;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+
+    .points {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      .buttons {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>🏠 Family Quest</h1>
+      <p>کارهای خانواده، امتیازها و پاداش‌ها</p>
+    </div>
+
+    <div class="card">
+      <h2>👋 خوش اومدی!</h2>
+      <p>اینجا قراره کارهای روزانه، امتیازها و پاداش‌های خانواده مدیریت بشن.</p>
+    </div>
+
+    <div class="card">
+      <h2>⭐ امتیاز من</h2>
+      <div class="points">0 ⭐</div>
+    </div>
+
+    <div class="card">
+      <h2>📋 کارهای امروز</h2>
+      <p>هنوز کاری ثبت نشده.</p>
+    </div>
+
+    <div class="card">
+      <h2>🎁 امکانات</h2>
+
+      <div class="buttons">
+        <button>📋 کارهای من</button>
+        <button>🛍️ فروشگاه پاداش</button>
+        <button>🏆 سطح و لقب</button>
+        <button>👨‍👩‍👧‍👦 خانواده</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
